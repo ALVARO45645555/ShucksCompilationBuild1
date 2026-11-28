@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shucks Compilation Build</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="capa fondo" data-depth="6"></div>
+  <div class="capa fondo bloom" data-depth="6"></div>
+  <div class="luz"></div>
+
+  <div class="capa entera borde" data-depth="10" style="--img:url('pillar-edge.png')"></div>
+
+  <div class="capa entera" data-depth="14" style="--img:url('pillar-3.png')"></div>
+  <div class="capa lados"  data-depth="22" style="--img:url('pillar-2.png')"><i class="l"></i><i class="r"></i></div>
+  <div class="capa lados orbes" data-depth="32" style="--img:url('pillar-1.png')"><i class="l"></i><i class="r"></i></div>
+
+  <main>
+    <section class="panel">
+      <div class="contenido">
+      <h1>
+        <span class="a">Shucks</span>
+        <span class="b">Compilation</span>
+        <span class="a">Build</span>
+      </h1>
+
+      <a class="boton" href="Shucks-Compilation-Build.zip" download>
+        <span>Download</span>
+      </a>
+      </div>
+    </section>
+  </main>
+
+  <canvas id="brasas"></canvas>
+  <div class="vineta"></div>
+  <div class="grano"></div>
+  <div class="intro"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
